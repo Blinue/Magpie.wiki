@@ -12,7 +12,7 @@
 
 ## 出现 0x88990027 错误
 
-你的屏幕分辨率不被支持，见 [#17](https://github.com/Blinue/Magpie/issues/17)
+你的屏幕分辨率不被你的GPU支持，见 [#17](https://github.com/Blinue/Magpie/issues/17)
 
 ## 使用 WinRT Capture 抓取模式崩溃
 
