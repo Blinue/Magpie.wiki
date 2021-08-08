@@ -25,3 +25,7 @@
 ## 卡顿/延迟
 
 Magpie 在 GPU 上执行缩放运算，确保你有一个主流的 GPU，否则请提交 issue。
+
+## 我想对 Magpie 做一些喜闻乐见的事情，需要获得许可吗？
+
+不需要，只要你遵守它的 [LICENSE](https://github.com/Blinue/Magpie/blob/master/LICENSE)。
