@@ -29,3 +29,7 @@ Magpie 在 GPU 上执行缩放运算，确保你有一个主流的 GPU，否则�
 ## 我想对 Magpie 做一些喜闻乐见的事情，需要获得许可吗？
 
 不需要，但你要遵守它的 [LICENSE](https://github.com/Blinue/Magpie/blob/master/LICENSE)。
+
+## 我在多人游戏中使用 Magpie 会被认定为作弊吗？
+
+我无法给出确定的答复，见 [#28](https://github.com/Blinue/Magpie/issues/28)。
