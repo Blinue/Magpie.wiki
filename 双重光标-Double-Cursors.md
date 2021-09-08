@@ -4,6 +4,9 @@ The following items show that whether some games need injection to avoid creatin
 欢迎任何人贡献测试结果并更新进度状态  
 Anyone could add their tests' results into the table or fix the outdated data in the list.
 
+_下个版本（v0.6.1）将可能彻底解决这个问题  
+The problem would be solved in the next version (v0.6.1)_
+
 **-1**：暂时无法解决 issue  
 **0**：不需要 No injection  
 **1**：运行时注入 Runtime injection  
