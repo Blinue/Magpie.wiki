@@ -1,11 +1,11 @@
-以下条目列出了部分游戏是否需要注入以避免双光标  
+以下条目列出了部分游戏是否需要注入以避免双光标（v0.5.2）  
 The following items show that whether some games need injection to avoid creating double cursors.
 
 欢迎任何人贡献测试结果并更新进度状态  
 Anyone could add their tests' results into the table or fix the outdated data in the list.
 
-_下个版本（v0.6.1）将可能彻底解决这个问题  
-The problem would be solved in the next version (v0.6.1)_
+_v0.6.1已基本解决这个问题  
+The problem has be solved in Magpie v0.6.1_
 
 **-1**：暂时无法解决 issue  
 **0**：不需要 No injection  
