@@ -4,8 +4,8 @@ The following items show that whether some games need injection to avoid creatin
 欢迎任何人贡献测试结果并更新进度状态  
 Anyone could add their tests' results into the table or fix the outdated data in the list.
 
-_v0.6.1已基本解决这个问题  
-The problem has be solved in Magpie v0.6.1_
+_v0.6.1已基本解决这个问题（需要系统版本至少为2004）  
+The problem has be solved in Magpie v0.6.1 (win10 ver.2004)_
 
 **-1**：暂时无法解决 issue  
 **0**：不需要 No injection  
