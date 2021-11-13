@@ -101,18 +101,6 @@ SAVE 指令可指定多个输出（DirectX 限制最多 8 个）：
 void Pass[n](float2 pos, out float4 target1, out float4 target2);
 ```
 
-生成的 main 函数为：
-``` hlsl
-void main(
-	float4 p : SV_POSITION,
-	float2 c : TEXCOORD0,
-	out float4 t0 : SV_TARGET0,
-	out float4 t1 : SV_TARGET1
-) {
-	Pass[n](c, t0, t1);
-}
-```
-
 **从文件加载纹理**
 
 TEXTURE 指令可从文件加载纹理
