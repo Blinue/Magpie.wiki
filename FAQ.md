@@ -25,7 +25,7 @@ v0.6.1 之后不应遇到此问题。如果你在最新版本上遇到了这个�
 
 ## 卡顿/延迟
 
-Magpie 在 GPU 上执行缩放运算，确保你有一个主流的 GPU，否则请提交 issue。
+请查看[性能优化建议](https://github.com/Blinue/Magpie/wiki/%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E5%BB%BA%E8%AE%AE)。
 
 ## 我想对 Magpie 做一些喜闻乐见的事情，需要获得许可吗？
 
