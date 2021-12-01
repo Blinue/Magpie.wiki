@@ -36,5 +36,3 @@ v0.6.1 之后不应遇到此问题。如果你在最新版本上遇到了这个�
 不需要，但你要遵守它的[许可证](https://github.com/Blinue/Magpie/blob/master/LICENSE)（GPLv3）。
 
 ## 在多人游戏中使用 Magpie 会被认定为作弊吗？
-
-Magpie 被设计为非侵入式，可以安全的在各种多人游戏中使用。目前没有因使用 Magpie 被封禁的报告。
