@@ -2,7 +2,7 @@
 
 In order to compile Magpie, you need to first install:
 
-1. The latest version of Visual Studio 2022. You need to install both "Desktop development with C++" and "Universal Windows Platform development" workloads and Windows SDK build 22621 or newer.
+1. The latest version of Visual Studio 2022. You need to install both "Desktop development with C++" and "Universal Windows Platform development" workloads and Windows SDK build 26100 or newer.
 2. [CMake](https://cmake.org/)
 
    You can also use the built-in CMake of Visual Studio, which is located at `%ProgramFiles%\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin`.
@@ -39,7 +39,7 @@ To enable touch input support, TouchHelper.exe needs to be signed. While signing
 3. Run the following command in the root directory of the repository:
 
 ```bash
-python publish.py x64 unpackaged <pfx path> <pfx password>
+python scripts/publish.py --pfx-path=<pfx path> --pfx-password=<pfx password>
 ```
 
 This will compile Magpie and sign TouchHelper.exe. The compiled files will be located in `publish\x64`.
